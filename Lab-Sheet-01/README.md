@@ -3,9 +3,13 @@ Lab Sheet 01 – Sentiment Analysis Using Traditional Machine Learning
 Module Information
 
 Module: PUSL 3205 – Large Language Models and Generative AI
+
 Lab Sheet: 01
+
 Topic: Sentiment Analysis Using Traditional Machine Learning
+
 Programming Language: Python
+
 Platform: Google Colab
 
 1.This practical session focuses on Sentiment Analysis using Traditional Machine Learning techniques. The main goal is to understand Natural Language Processing (NLP) techniques and to build a machine learning model that classifies text reviews as positive or negative.
