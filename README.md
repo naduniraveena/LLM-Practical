@@ -1,8 +1,8 @@
- LLM-Practical
+LLM-Practical
 
 I am sharing LLM Practical Lab Sheets.
 
-## Lab Sheets
+Lab Sheets
 
 - [Lab Sheet 01](./Lab-Sheet-01/)
 
