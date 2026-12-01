@@ -1,142 +1,128 @@
-# Lab Sheet 03 – Developing a Tiny Transformer Language Model
+Lab Sheet 03 – Developing a Tiny Transformer Language Model
 
-## 1. Module Information
-- **Module:** PUSL 3205 – Large Language Models and Generative AI
-- **Lab Sheet:** 03
-- **Topic:** Developing a Tiny Transformer Language Model
-- **Programming Language:** Python
-- **Dataset:** TinyStories (Hugging Face)
+1. Module Information
+Module: PUSL 3205 – Large Language Models and Generative AI
+Lab Sheet: 03
+Topic: Developing a Tiny Transformer Language Model
+Programming Language: Python
+Dataset: TinyStories (Hugging Face)
 
-## 2. Introduction
+2. Introduction
+This practical session focuses on building a Transformer-based language model using Python and the TinyStories dataset.
+The goal is to understand how Transformer models work. It also helps to see how language models can predict the next token in a sequence and generate text.
 
-This practical session focuses on developing a small Transformer-based language model using Python and the TinyStories dataset.
-
-The main purpose is to understand the architecture of Transformer models and learn how language models predict the next token and generate text.
-
-## 3. Objectives
-
-- Understand the basic Transformer architecture.
-- Load and explore the TinyStories dataset.
-- Perform text preprocessing and tokenization.
-- Prepare training data for next-token prediction.
-- Build a Transformer language model.
-- Train and evaluate the model.
+3. Objectives
+- Understand the structure of a Transformer model.
+- Load and examine the TinyStories dataset.
+- Preprocess the text. Convert it into tokens.
+- Prepare data for token prediction.
+- Build a Transformer language model from scratch.
+- Train the model and measure its performance.
 - Generate stories using the trained model.
 
-## 4. Dataset
-
-**Dataset:** TinyStories
-
-**Source:** Hugging Face
-
+4. Dataset
+Dataset: TinyStories
+Source: Hugging Face
 https://huggingface.co/datasets/roneneldan/TinyStories
 
-The dataset contains short stories that can be used to train small language models.
+The dataset has stories. These are great for training language models.
 
-## 5. Tasks and Implementation
+5. Tasks and Implementation
 
-### Task 01 – Load the Dataset
+Task 01 – Load the Dataset
 - Load the TinyStories dataset from Hugging Face.
-- Explore the dataset.
-- Display sample stories.
-- Examine text length and structure.
+- Look at the structure of the dataset.
+- Show a sample stories.
+- Check how long the stories are and how they are formatted.
 
-### Task 02 – Preprocess the Text
-- Select a small subset of stories.
-- Tokenize the text at character level or using a tokenizer.
+Task 02 – Preprocess the Text
+- Pick a number of stories from the dataset.
+- Convert the text into tokens. This can be done at the character level. Using a tokenizer.
 
-### Task 03 – Prepare Training Data
-- Create input sequences.
-- Create corresponding target sequences.
-- Prepare data for next-token prediction.
+Task 03 – Prepare Training Data
+- Create input sequences from the tokens.
+- Create matching target sequences.
+- Organize the data so that the model learns to predict the token.
 
-### Task 04 – Build the Transformer Architecture
-Implement the following components:
+Task 04 – Build the Transformer Architecture
 
-- Token embeddings.
-- Positional embeddings.
-- Masked multi-head self-attention.
-- Feed-forward layers.
-- Residual connections.
-- Layer normalization.
+Implement the following parts:
+- Token embeddings to convert tokens into vectors.
+- Embeddings to add information about word positions.
+- Masked multi-head self-attention to let the model focus on relevant words.
+- Feed-forward layers to process the attention outputs.
+- Residual connections to help with training models.
+- Layer normalization to stabilize learning.
 
-### Task 05 – Initialize the Model
-- Initialize Transformer parameters.
-- Configure the loss function.
-- Configure the optimizer.
+Task 05 – Initialize the Model
+- initial values for the model parameters.
+- Choose a loss function, like cross-entropy.
+- Select an optimizer, such as Adam, to update the model.
 
-### Task 06 – Train the Model
-- Feed input sequences into the Transformer.
-- Predict the next tokens.
-- Calculate cross-entropy loss.
-- Perform backpropagation.
-- Update model parameters.
+Task 06 – Train the Model
+- Feed input sequences into the model.
+- Get predictions for the token.
+- Measure the difference between predictions and actual tokens.
+- Use backpropagation to update the model weights.
 
-### Task 07 – Monitor Training
-- Record training loss.
-- Record validation loss.
-- Plot loss curves across epochs.
+Task 07 – Monitor Training
+- Track the training loss after each epoch.
+- Track the validation loss to check for overfitting.
+- Plot the loss curves over time to see how training progresses.
 
-### Task 08 – Evaluate the Model
-- Calculate validation loss.
-- Calculate perplexity.
-- Evaluate next-token prediction performance.
+Task 08 – Evaluate the Model
+- Check the validation loss.
+- Calculate perplexity as a measure of model confidence.
+- Test how well the model predicts the token.
 
-### Task 09 – Generate Stories
-- Provide a starting prompt such as "Once upon a time".
-- Generate text using the trained Transformer model.
+Task 09 – Generate Stories
+- Give the model a starting sentence, like " upon a time”.
+- Let the model generate text word by word.
+- Keep generating until a stop condition is met.
 
-### Task 10 – Experiment with Model Settings
-Change and observe the effects of:
+Task 10 – Experiment with Model Settings
+- Change the number of Transformer layers.
+- Try numbers of attention heads.
+- Increase or decrease the number of training epochs.
+- Compare how these changes affect the training loss and the text generated.
 
-- Number of Transformer layers.
-- Number of attention heads.
-- Number of training epochs.
+Task 11 – Save the Trained Model
+- Save the model weights and configuration.
+- - Store them in a file for use in text generation.
 
-Compare the effects on training loss and generated text.
+Optional Task – Build a Chat Window
+- Use Gradio to create a chat interface.
+- Let users type a prompt and see the model generate a response.
 
-### Task 11 – Save the Trained Model
-Save the trained model parameters and configuration for future text generation.
-
-### Optional Task – Build a Chat Window
-Create a simple chat interface using Gradio.
-
-## 6. Results and Evidence
+6. Results and Evidence
 
 Include screenshots of:
+- Loading and exploring the dataset.
+- Text preprocessing and tokenization steps.
+- The Transformer architecture diagram.
+- Training outputs, like loss values per batch.
+- Training and validation loss graphs over epochs.
+- Model evaluation results, including loss and perplexity.
+- Examples of stories generated by the model.
+- The saved model files.
+- Optional Gradio chat interface in action.
 
-- Dataset loading and exploration.
-- Text preprocessing and tokenization.
-- Transformer architecture.
-- Model training outputs.
-- Training and validation loss graphs.
-- Model evaluation results.
-- Generated stories.
-- Saved model files.
-- Optional Gradio chat interface.
+7. Learning Outcomes
 
-## 7. Learning Outcomes
+After completing this session, I learned and practiced:
+- How the Transformer model is built and how it works.
+- How to work with datasets from Hugging Face.
+- How to preprocess text. Tokenize it.
+- How to prepare data for token prediction.
+- How to. Train a Transformer model.
+- How to evaluate a language model using loss and perplexity.
+- How to generate text using a trained model.
+- How changing model settings affects performance.
 
-After completing this practical session, I gained knowledge and practical experience in:
+8. Performance Discussion
+I looked at how different settings affect the model. For example, increasing the number of Transformer layers helps the model learn complex patterns. More attention heads allow the model to focus on parts of the input at once. Training for epochs helps the model learn better, but too many can lead to overfitting.
 
-- Understanding Transformer architecture.
-- Working with Hugging Face datasets.
-- Text preprocessing and tokenization.
-- Next-token prediction.
-- Building and training Transformer models.
-- Evaluating language models using loss and perplexity.
-- Generating text using a trained language model.
-- Experimenting with model hyperparameters.
+Using connections and layer normalization made training more stable. The masked self-attention allowed the model to focus on previous tokens, which is important for language generation.
 
-## 8. Performance Discussion
-
-Discuss the mechanisms used to improve model performance, including the effects of Transformer layers, attention heads, training epochs, and training settings.
-
-## 9. Conclusion
-
-This practical session provided hands-on experience in developing a tiny Transformer language model. It helped improve my understanding of how Transformer architectures process text, learn language patterns, predict the next token, and generate stories.
-
----
-
-**Module:** PUSL 3205 – Large Language Models and Generative AI  
-**Lab:** 03 – Developing a Tiny Transformer Language Model
+9. Conclusion
+This practical session gave me experience in building a tiny Transformer language model. It helped me better understand how Transformer models process text, learn from data, predict the token and create stories. I now have a picture of how large language models work, even if on a small scale.
