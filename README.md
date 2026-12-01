@@ -16,7 +16,7 @@ Lab Sheets
 
 - [Lab Sheet 06](./Lab-Sheet-06/)
 
-## Folder Contents
+Folder Contents
 
 Each Lab Sheet contains:
 
@@ -26,7 +26,7 @@ Each Lab Sheet contains:
 
 - **README** – Lab sheet documentation.
 
-## Tools Used
+Tools Used
 
 - Python
 
