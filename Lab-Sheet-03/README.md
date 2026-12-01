@@ -2,9 +2,13 @@ Lab Sheet 03 – Developing a Tiny Transformer Language Model
 
 1. Module Information
 Module: PUSL 3205 – Large Language Models and Generative AI
+
 Lab Sheet: 03
+
 Topic: Developing a Tiny Transformer Language Model
+
 Programming Language: Python
+
 Dataset: TinyStories (Hugging Face)
 
 2. Introduction
