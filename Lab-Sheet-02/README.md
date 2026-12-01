@@ -102,7 +102,7 @@ They helped with:
 
 - Identifying who will use the product.
 
--. Shaping the final product concept.
+- Shaping the final product concept.
 
 Development Process
 
