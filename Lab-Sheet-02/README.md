@@ -122,7 +122,7 @@ Development Process
 
 Final Presentation
 
-Each group is required to give a **2–3 minute presentation** explaining:
+Each group is required to give a 2–3 minute presentation explaining:
 
 - The identified problem.
 
