@@ -2,11 +2,11 @@ Lab Sheet 02 – AI in Challenges
 
 Module Information
 
-- **Module:** PUSL 3205 – Large Language Models and Generative AI
+- Module: PUSL 3205 – Large Language Models and Generative AI
 
-- **Lab Sheet:** 02
+- Lab Sheet: 02
 
-- **Topic:** AI in Everyday Challenges
+- Topic: AI in Everyday Challenges
 
 
 
@@ -14,7 +14,7 @@ This practical activity focuses on using Large Language Models (LLMs) to spot an
 
 The main objective is to use an LLM as a partner in product development, to generate ideas and to build an innovative product that solves a real problem.
 
-## Objectives
+Objectives
 
 - Understand how LLMs can help in situations.
 
@@ -28,47 +28,47 @@ The main objective is to use an LLM as a partner in product development, to gene
 
 - Build a visual prototype or mock‑up.
 
-## Group Challenge
+Group Challenge
 
 The lab sheet offers eight possible challenges:
 
-1. **Group 1 – The Forgetful Student:** A product that helps students remember and manage their belongings.
+1. Group 1 – The Forgetful Student:** A product that helps students remember and manage their belongings.
 
-2. **Group 2 – The Distracted Student:** A product that helps students improve their concentration and study focus.
+2. Group 2 – The Distracted Student:** A product that helps students improve their concentration and study focus.
 
-3. **Group 3 – The Food Waster:** A product or service that helps reduce food waste.
+3. Group 3 – The Food Waster:** A product or service that helps reduce food waste.
 
-4. **Group 4 – The Dehydrated Student:** A product that encourages students to drink water throughout the day.
+4. Group 4 – The Dehydrated Student:** A product that encourages students to drink water throughout the day.
 
-5. **Group 5 – The Busy Student:** A product that helps students organize tasks and manage their time.
+5. Group 5 – The Busy Student:** A product that helps students organize tasks and manage their time.
 
-6. **Group 6 – The Plastic Problem:** A product that helps students reduce single‑use plastic waste.
+6. Group 6 – The Plastic Problem:** A product that helps students reduce single‑use plastic waste.
 
-7. **Group 7 – The Overloaded Student:** A product that helps students carry and organize their belongings.
+7. Group 7 – The Overloaded Student:** A product that helps students carry and organize their belongings.
 
-8. **Group 8 – The Budget‑Challenged Student:** A product that helps students understand and manage their spending.
+8. Group 8 – The Budget‑Challenged Student:** A product that helps students understand and manage their spending.
 
-## Selected Group Challenge
+Selected Group Challenge
 
-- **Group Number:** [Enter Group Number]
+- Group Number:** [Enter Group Number]
 
-- **Selected Challenge:** [Enter Selected Challenge]
+- Selected Challenge:** [Enter Selected Challenge]
 
-## Product Development
+Product Development
 
-### 1. Problem Identification
+1. Problem Identification
 
 [Describe the problem chosen by the group.]
 
-### 2. Product Concept
+2. Product Concept
 
-- **Product Name:** [Enter Product Name]
+- Product Name:** [Enter Product Name]
 
-- **Product Description:** [Describe the proposed product.]
+- Product Description:** [Describe the proposed product.]
 
-- **Main Purpose:** [Explain how the product solves the problem.]
-
-### 3. Key Features
+- Main Purpose:** [Explain how the product solves the problem.]
+- 
+3. Key Features
 
 - [Feature 1]
 
@@ -78,15 +78,15 @@ The lab sheet offers eight possible challenges:
 
 - [Feature 4]
 
-### 4. Target Users
+4. Target Users
 
 [Describe the people who will use this product.]
 
-### 5. Visual Prototype / Mock‑up
+5. Visual Prototype / Mock‑up
 
 [Add the product design, prototype image or screenshots.]
 
-## Use of Large Language Models (LLMs)
+Use of Large Language Models (LLMs)
 
 LLMs were used as partners in product development during this activity.
 
@@ -104,7 +104,7 @@ They helped with:
 
 -. Shaping the final product concept.
 
-## Development Process
+Development Process
 
 1. Identified a challenge that students face.
 
@@ -120,7 +120,7 @@ They helped with:
 
 7. Prepared the group presentation.
 
-## Final Presentation
+Final Presentation
 
 Each group is required to give a **2–3 minute presentation** explaining:
 
@@ -132,7 +132,7 @@ Each group is required to give a **2–3 minute presentation** explaining:
 
 - How LLMs were used during the activity.
 
-## Learning Outcomes
+Learning Outcomes
 
 After completing this activity, students gain experience in:
 
