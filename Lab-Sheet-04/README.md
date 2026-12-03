@@ -2,24 +2,24 @@ Lab Sheet 04 – Fine-Tuning an LLM using LoRA/QLoRA
 
 Module Information
 
-- Module:PUSL 3205 – Large Language Models and Generative AI
-- Lab Sheet:04
-- Topic:Fine-Tuning an LLM using LoRA/QLoRA
+- Module: PUSL 3205 – Large Language Models and Generative AI
+- Lab Sheet: 04
+- Topic: Fine-Tuning an LLM using LoRA/QLoRA
 
 Introduction
 
-This practical focuses on fine-tuning a pre-trained Large Language Model (LLM) using Parameter-Efficient Fine-Tuning (PEFT) techniques such as LoRA and QLoRA.
+This practical focuses on fine-tuning a pre-trained Large Language Model (LLM) using Parameter-Efficient Fine-Tuning techniques such as LoRA and QLoRA.
 
-The objective is to adapt a small instruction-tuned language model to answer questions in a specific domain using a custom question-and-answer dataset.
+In this practical, the Qwen2.5-0.5B-Instruct model is selected and adapted to work as a Sri Lankan Tourism Information Assistant using a custom question-and-answer dataset.
 
 Objectives
 
 - Understand the process of fine-tuning a pre-trained LLM.
 - Explore LoRA and QLoRA techniques.
-- Check GPU availability and memory.
+- Check GPU availability.
 - Prepare a domain-specific question-and-answer dataset.
-- Configure LoRA using the PEFT library.
-- Fine-tune an LLM using supervised learning.
+- Configure QLoRA using the PEFT library.
+- Prepare a model for supervised fine-tuning.
 - Compare the original model with the fine-tuned model.
 
 Tools and Technologies
@@ -38,7 +38,7 @@ Practical Activities
 
 1. Install Required Libraries
 
-Install the required Python libraries:
+The required libraries were installed for the fine-tuning process:
 
 - transformers
 - datasets
@@ -49,104 +49,169 @@ Install the required Python libraries:
 
 2. Check GPU Availability
 
-Check whether a GPU is available and identify its type and memory.
+GPU availability was checked using PyTorch.
 
-Record:
-- Available GPU: [Enter GPU name]
-- GPU Memory: [Enter GPU memory]
-- Why is a GPU useful for LLM fine-tuning?
+Results:
+
+- GPU Availability: GPU not available.
+- GPU Name: Not detected.
+- GPU Memory: Not available.
+
+Observation:
+
+The environment did not detect an available GPU. A GPU is useful for LLM fine-tuning because it accelerates model computations and helps handle large model parameters efficiently.
 
 3. Select a Pre-trained Language Model
 
-Choose a small instruction-tuned causal language model compatible with the available GPU.
+The following instruction-tuned causal language model was selected:
 
-Example models:
+Selected Model:
 
-- `Qwen/Qwen2.5-0.5B-Instruct`
-- `HuggingFaceTB/SmolLM2-360M-Instruct`
+`Qwen/Qwen2.5-0.5B-Instruct`
 
-Selected Model: [Enter selected model name]
+This model was selected for the Sri Lankan Tourism Information Assistant project.
 
 4. Create a Custom Dataset
 
-Create a domain-specific dataset containing at least 30 question-and-answer pairs.
-
-Example domain: Computer Shop.
-
-The dataset should contain questions and answers related to the selected domain.
+A custom question-and-answer dataset was created for the Sri Lankan tourism domain.
 
 Dataset Information:
-- Domain: [Enter selected domain]
-- Number of Question-and-Answer Pairs: [Enter number]
-- Dataset Format: [Enter dataset format]
+
+- Domain: Sri Lankan Tourism Information Assistant
+- Total Questions: 30
+- Training Samples: 27
+- Testing Samples: 3
+- Dataset Format: Hugging Face Dataset created from a list of question-and-answer dictionaries.
+
+**Example Question:**
+
+```text
+Where is Ella located?
+```
+
+**Example Answer:**
+
+text
+Ella is a beautiful tourist town located in the Badulla District of Uva Province in Sri Lanka.
+
+
+The dataset contains tourism-related questions and answers about Sri Lanka.
 
 5. Configure LoRA / QLoRA
 
-Use the PEFT library to configure LoRA for efficient fine-tuning.
+The PEFT library was used to configure QLoRA for parameter-efficient fine-tuning.
 
-If GPU memory is limited and the selected model supports it, use QLoRA with 4-bit quantization.
 
-6. Fine-Tune the Model
+The model configuration was completed successfully.
 
-Use a supported supervised fine-tuning workflow, such as Hugging Face TRL's `SFTTrainer`.
+Configuration Result:
 
-Train the selected model using the prepared custom dataset.
+text
+QLoRA configuration completed!
+
+
+The model weights were loaded successfully during the configuration process.
+
+6. Prepare the Fine-Tuning Trainer
+
+Hugging Face TRL was used to prepare the supervised fine-tuning workflow.
+
+The dataset preparation steps completed successfully:
+
+- Adding EOS tokens.
+- Tokenizing the training dataset.
+- Building training labels.
+- Truncating training examples.
+- Preparing evaluation data.
+- Creating the trainer.
+
+Result:
+
+text
+Trainer created successfully!
+
+
+Observation:
+
+A warning indicated that no accelerator was available for the data loader. Therefore, GPU-based training was not available in the current environment.
 
 7. Test the Original and Fine-Tuned Models
 
-Test both models using the same questions.
+The original and fine-tuned models should be tested using the same questions.
 
-Include:
+Testing should include:
+
 - Questions from the training dataset.
-- Questions that were not included in the training dataset.
+- Questions not included in the training dataset.
 
-Compare the responses generated by both models.
+Compare the answers to identify improvements in Sri Lankan tourism-related responses.
 
 Results and Observations
+Model Information
 
-Original Model
+| Item | Result |
 
-[Add original model responses and screenshots here.]
+| Selected Model | Qwen/Qwen2.5-0.5B-Instruct |
+| Domain | Sri Lankan Tourism |
+| Total Questions | 30 |
+| Training Samples | 27 |
+| Testing Samples | 3 |
+| GPU Availability | Not available |
+| Fine-Tuning Method | QLoRA |
+| QLoRA Configuration | Completed |
+| Trainer Creation | Successful |
 
-Fine-Tuned Model
+Dataset Example
 
-[Add fine-tuned model responses and screenshots here.]
+Question:
 
-Comparison
+Where is Ella located?
+
+Answer:
+
+Ella is a beautiful tourist town located in the Badulla District of Uva Province in Sri Lanka.
+
+Model Comparison
+
+The original and fine-tuned models should be evaluated using the same test questions.
 
 | Evaluation | Original Model | Fine-Tuned Model |
 
-| Domain-specific knowledge | [Observation] | [Observation] |
-| Answer relevance | [Observation] | [Observation] |
-| Answer accuracy | [Observation] | [Observation] |
-| Unseen question responses | [Observation] | [Observation] |
+| Tourism-related knowledge | To be evaluated | To be evaluated |
+| Answer relevance | To be evaluated | To be evaluated |
+| Answer accuracy | To be evaluated | To be evaluated |
+| Unseen question responses | To be evaluated | To be evaluated |
+
+Note: Actual comparison results should be added after testing both models.
 
 Screenshots
 
-Add practical screenshots below:
+The following screenshots show the practical implementation:
 
-- GPU availability and details.
-- Selected pre-trained model.
-- Custom dataset.
-- LoRA / QLoRA configuration.
-- Fine-tuning process.
-- Original model outputs.
-- Fine-tuned model outputs.
-- Model comparison.
+1. GPU availability check.
+2. Selected Qwen2.5-0.5B-Instruct model.
+3. Custom Sri Lankan tourism dataset containing 30 questions.
+4. Training and testing dataset split.
+5. QLoRA configuration.
+6. Model loading and trainer creation.
+7. Dataset tokenization and preparation.
 
 Learning Outcomes
 
 After completing this practical, students should be able to:
 
 - Understand LLM fine-tuning.
-- Explain the differences between LoRA and QLoRA.
+- Explain LoRA and QLoRA techniques.
 - Prepare a domain-specific dataset.
-- Apply PEFT techniques to pre-trained models.
-- Fine-tune an LLM using supervised fine-tuning.
-- Evaluate and compare model performance.
+- Select an instruction-tuned language model.
+- Configure parameter-efficient fine-tuning.
+- Prepare a supervised fine-tuning workflow.
+- Evaluate and compare model responses.
 
 Conclusion
 
-This practical demonstrates how a pre-trained Large Language Model can be adapted to a specific domain using LoRA or QLoRA.
+This practical demonstrates the process of preparing a pre-trained Large Language Model for domain-specific fine-tuning using QLoRA.
 
-By preparing a custom dataset and fine-tuning the model, students gain practical experience in parameter-efficient fine-tuning and understand how model responses can be improved for domain-specific tasks.
+The Qwen2.5-0.5B-Instruct model was selected and a custom dataset containing 30 Sri Lankan tourism-related questions and answers was prepared. The QLoRA configuration and trainer creation steps completed successfully.
+
+The practical provided experience in dataset preparation, model configuration, and supervised fine-tuning workflows.
