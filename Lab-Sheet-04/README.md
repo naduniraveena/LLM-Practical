@@ -214,7 +214,6 @@ This practical demonstrates the process of preparing a pre-trained Large Languag
 
 The Qwen2.5-0.5B-Instruct model was selected and a custom dataset containing 30 Sri Lankan tourism-related questions and answers was prepared. The QLoRA configuration and trainer creation steps completed successfully.
 
-The practical provided experience in dataset preparation, model configuration, and supervised fine-tuning workflows.
 
 
 
