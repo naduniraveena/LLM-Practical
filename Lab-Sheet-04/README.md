@@ -2,9 +2,9 @@ Lab Sheet 04 – Fine-Tuning an LLM using LoRA/QLoRA
 
 Module Information
 
-- Module:** PUSL 3205 – Large Language Models and Generative AI
-- Lab Sheet:** 04
-- Topic:** Fine-Tuning an LLM using LoRA/QLoRA
+- Module:PUSL 3205 – Large Language Models and Generative AI
+- Lab Sheet:04
+- Topic:Fine-Tuning an LLM using LoRA/QLoRA
 
 Introduction
 
